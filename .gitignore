@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local env / editor files
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+
+# Original, uncompressed source media (optimized copies live in src/assets/media)
+/Cafe.mp4
+/Cafe_space.mp4
+/Cafe_front_gate.jpg
+/711369293_*.jpg
